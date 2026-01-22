@@ -1,0 +1,6 @@
+Name: Oghidi Itsemhe
+Matric Number: 23CG034109
+Machine Learning Algorithm Used: Random Forest Regressor
+Model persistence method used: Joblib
+Live URL: https://houseprice-project-johnson-ige-olayinka.onrender.com/
+GitHub repository link: https://github.com/itsemhee/HousePrice_Project.git
